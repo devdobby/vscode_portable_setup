@@ -1,15 +1,39 @@
-﻿# [VS Code 확장 프로그램 목록]
+# [VS Code 확장 프로그램 목록]
 # '#'으로 시작하는 줄은 무시됩니다.
 # 여기에 설치하고 싶은 확장 ID를 적으세요.
-
-# === Essential ===
-#MS-CEINTL.vscode-language-pack-ko
-#esbenp.prettier-vscode
-
-# === Python ===
-#ms-python.python
-
-# === Remote Server ===
+# 현재 설치된 vscode extensions 확인 : code --list-extensions
+achil.vscode-javascript-repl
+batisteo.vscode-django
+continue.continue
+cweijan.vscode-excel
+darkriszty.markdown-table-prettify
+dbaeumer.vscode-eslint
+esbenp.prettier-vscode
+flesler.url-encode
+github.copilot-chat
+google.gemini-cli-vscode-ide-companion
+google.geminicodeassist
+googlecloudtools.cloudcode
+grapecity.gc-excelviewer
+humao.rest-client
+janisdd.vscode-edit-csv
+mechatroner.rainbow-csv
+mermaidchart.vscode-mermaid-chart
+mjyoo2.hwpx-editor
+mongodb.mongodb-vscode
+ms-azuretools.vscode-containers
+ms-azuretools.vscode-docker
+ms-ceintl.vscode-language-pack-ko
+ms-ossdata.vscode-pgsql
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-pylance
+ms-python.vscode-python-envs
+ms-toolsai.jupyter
+ms-toolsai.jupyter-keymap
+ms-toolsai.jupyter-renderers
+ms-toolsai.vscode-jupyter-cell-tags
+ms-toolsai.vscode-jupyter-slideshow
 ms-vscode-remote.remote-containers
 ms-vscode-remote.remote-ssh
 ms-vscode-remote.remote-ssh-edit
@@ -17,3 +41,16 @@ ms-vscode-remote.remote-wsl
 ms-vscode-remote.vscode-remote-extensionpack
 ms-vscode.remote-explorer
 ms-vscode.remote-server
+natizyskunk.sftp
+octop162.markdown-table-editor
+pkief.material-icon-theme
+postman.postman-for-vscode
+pusnow.hwp
+ritwickdey.liveserver
+shahilkumar.docxreader
+shd101wyy.markdown-preview-enhanced
+takumii.markdowntable
+techer.open-in-browser
+tomoki1207.pdf
+tyriar.luna-paint
+yoshi389111.markdown-table-rainbow
